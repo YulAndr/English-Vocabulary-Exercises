@@ -13,15 +13,132 @@ exercise_tops.forEach(function(exercise_top) {
 });
 
 
-let ex_3_answers = ['word1', 'word2', 'word3', 'word1', 'word2', 'word3', 'word1', 'word2', 'word3','word1', 'word2', 'word1', 'word2'];
-
-let ex_4_answers = ['1', '2', '3', '4', '5', '6', '7', '8'];
-let ex_5_answers = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10'];
-let ex_6_answers = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20'];
-let ex_7_answers = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15'];
-let ex_8_answers = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14'];
-let ex_9_answers = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14'];
-let ex_13_answers = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16'];
+let ex_3_answers = [
+  "many wonderful experiences",
+  "local people",
+  "different cultures",
+  "so exciting",
+  "planning trips",
+  "doing some research",
+  "hotels",
+  "tours",
+  "hotel reservation",
+  "no fixed plans",
+  "hostels",
+  "guest houses",
+  "visit places that are off the beaten track"
+];
+let ex_4_answers = [
+  "regular customer",
+  "to make a living",
+  "to make a long story short",
+  "to make ends meet",
+  "to make an impression on",
+  "to make up one's mind",
+  "to make a face at",
+  "to make do with"
+];
+let ex_5_answers = [
+  "to get busy", 
+  "to get over something",
+  "to get a checkup",
+  "to get down to something",
+  "to get in touch",
+  "to get to know",
+  "to get along with",
+  "to get rid of",
+  "to get a load off one’s mind",
+  "to get up on the wrong side of the bed",
+];
+let ex_6_answers = [
+  "crew",
+  "monitors",
+  "aircraft",
+  "exit",
+  "rows",
+  "cabin",
+  "loss",
+  "masks",
+  "seat",
+  "nose",
+  "make",
+  "first",
+  "event",
+  "landing",
+  "rafts",
+  "below",
+  "luggage",
+  "flight",
+  "take",
+  "data"
+];
+let ex_7_answers = [
+  "captain",
+  "86A",
+  "33000",
+  "400",
+  "1:25",
+  "side",
+  "15",
+  "London",
+  "25",
+  "view",
+  "cabin",
+  "20",
+  "inflight",
+  "destination",
+  "flight",
+];
+let ex_8_answers = [
+  "or another",
+  "a way with",
+  "By the way",
+  "give way",
+  "in a way",
+  "way",
+  "the other way round",
+  "putting on airs",
+  "put off",
+  "Put out",
+  "put in his place",
+  "put yourself in their shoes",
+  "put",
+  "into words",
+];
+let ex_9_answers = [
+  "made her way",
+  "putting on airs",
+  "has a way",
+  "put",
+  "into words",
+  "in a way",
+  "Put in a good word",
+  "One way or another",
+  "give way",
+  "put off",
+  "the other way round",
+  "puts",
+  "way",
+  "give way",
+];
+let ex_13_answers = [
+  "get over",
+  "get along",
+  "get rid of",
+  "got up on the wrong side of the bed",
+  "trip",
+  "get a load off my",
+  "get over",
+  "get in touch",
+  "get rid of",
+  "get down to work",
+  "trip",
+  "get a checkup",
+  "get down",
+  "voyage",
+  "get a load off your head",
+  "get along",
+];
 
 function checkTest(correctAnswers, formID) {
   // Получаем форму  по id 
