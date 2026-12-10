@@ -148,8 +148,8 @@ function checkTest(correctAnswers, formID) {
   
   //предупраждение, если пользователь ввел не все ответы
   let empty = 0;
-  for (i = 0; i < inputs.length; i ++) {
-    if (inputs[i].value == '') {
+  for (let i = 0; i < inputs.length; i++) {
+    if (inputs[i].value.trim() === '') {
       empty++;
     }
   }
@@ -161,7 +161,10 @@ function checkTest(correctAnswers, formID) {
   let score = 0;
   
   for (let i = 0; i < inputs.length; i++) {
-    if (inputs[i].value == correctAnswers[i]) {
+    let answer = inputs[i].value.trim().replace(/\s+/g, ' ').toLowerCase();
+    let correctAnswer = correctAnswers[i];
+    correctAnswer = correctAnswer.trim().replace(/\s+/g, ' ').toLowerCase();
+    if (answer === correctAnswer) {
       score++;
       if (!inputs[i].classList.contains('correct')) inputs[i].classList.add('correct');
     } else {
